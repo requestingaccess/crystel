@@ -1,0 +1,13 @@
+# Virtual Environment
+venv/
+.venv/
+
+# PyInstaller Build Folders & Executables
+build/
+dist/
+*.spec
+*.exe
+
+# Python Cache
+__pycache__/
+*.pyc
